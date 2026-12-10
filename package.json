@@ -1,0 +1,32 @@
+{
+  "name": "build-ai-agents-from-scratch",
+  "version": "1.0.0",
+  "description": "Build AI Agents From Scratch with JavaScript: a framework-free agent loop with tool calling, memory and planning.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "demo": "node examples/02-multi-step.js",
+    "example:basic": "node examples/01-basic-agent.js",
+    "example:multistep": "node examples/02-multi-step.js",
+    "example:planning": "node examples/03-planning-and-memory.js",
+    "offline": "node scripts/offline-demo.js",
+    "tools": "node scripts/list-tools.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai-agents",
+    "openai",
+    "tool-calling",
+    "react-agent",
+    "from-scratch"
+  ],
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "openai": "^7.71.0"
+  }
+}
